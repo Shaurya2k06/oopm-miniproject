@@ -1,0 +1,19 @@
+Demo Script for Crypto Wallet Simulator
+==========================================
+
+This script demonstrates the menu-based interface with dynamic type safety.
+
+1. Start the program: ./crypto_wallet
+2. Create wallets for Alice and Bob
+3. Add Bitcoin and Ethereum tokens
+4. Perform deposits and transfers
+5. View transaction history
+6. Demonstrate OOP concepts
+
+The menu system provides:
+- Input validation with type safety
+- Error handling for invalid inputs
+- Dynamic wallet management
+- Interactive token operations
+- Real-time balance updates
+
